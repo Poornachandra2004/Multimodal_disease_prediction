@@ -1,0 +1,29 @@
+/* Healthcare App Premium Theme */
+.stApp {
+    background-color: #f8fbff;
+}
+
+h1, h2, h3 {
+    color: #1b4965;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.stButton>button {
+    background-color: #1b4965;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+}
+
+.stButton>button:hover {
+    background-color: #62b6cb;
+    color: white;
+}
+
+/* Data Card Styling */
+div[data-testid="stMetricValue"] {
+    color: #0077b6;
+    font-size: 2rem;
+}
